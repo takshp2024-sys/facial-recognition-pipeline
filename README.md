@@ -35,6 +35,9 @@ Raw Images
 └─────────────────────────────────┘
 ```
 
+<img width="651" height="868" alt="0" src="https://github.com/user-attachments/assets/3e5479f9-810d-4b4e-9f65-e5a9ac67942b" />
+<img width="651" height="868" alt="0" src="https://github.com/user-attachments/assets/2ef2cc66-fb5e-4970-ba63-9ee31099555f" />
+
 **Key concepts:**
 
 - **Face alignment** — Dlib locates 68 facial landmarks (inner eyes, bottom lip) and applies a geometric transform to standardize pose across all inputs.
